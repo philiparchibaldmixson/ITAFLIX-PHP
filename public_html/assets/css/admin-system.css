@@ -1,0 +1,64 @@
+/* ITAFLIX Admin: páginas de sistema (usuários, pagamentos, moderação, configurações, diagnóstico, backup) */
+.plain-list { margin: 0; padding-left: 1.1em; }
+.stack { display: grid; gap: 10px; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.upper { text-transform: uppercase; }
+.nowrap { white-space: nowrap; }
+.break-all { word-break: break-all; display: inline-block; }
+.wrap-cell { min-width: 220px; max-width: 420px; word-break: break-word; }
+.kv-narrow { grid-template-columns: 130px 1fr; }
+.form-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.actions-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 18px; align-items: center; }
+.check-list { display: grid; gap: 12px; margin-bottom: 18px; }
+.inline-row { display: flex; gap: 12px; align-items: flex-end; flex-wrap: wrap; }
+.inline-row .field { margin-bottom: 0; }
+.inline-row .grow, .inline-row > .input { flex: 1; min-width: 220px; }
+.inline-field { display: inline-flex; align-items: center; gap: 8px; }
+.inline-field .input { width: auto; min-width: 0; }
+.section-title { font-size: 1.05rem; margin: 26px 0 12px; }
+.sub-h { margin-top: 26px; }
+.steps { padding-left: 1.2em; margin: 0; display: grid; gap: 8px; color: var(--muted); font-size: .92rem; }
+.textarea.tall { min-height: 220px; }
+
+.stat-card.is-active { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+a.stat-card { display: block; color: inherit; }
+.sys-detail { margin-bottom: 22px; }
+.sys-detail .kv { margin-top: 6px; }
+.message-body { margin-top: 18px; padding: 18px; background: var(--surface-2); border-radius: 12px; line-height: 1.7; word-break: break-word; }
+.row-unread td { background: color-mix(in srgb, var(--accent) 6%, transparent); }
+.row-unread strong { font-weight: 800; }
+
+.temp-pw { display: grid; gap: 6px; }
+.temp-pw-code { font-size: 1.25rem; letter-spacing: .08em; padding: 8px 14px; width: fit-content; user-select: all; }
+.takedown-box { margin-top: 18px; padding: 16px; border: 1px solid color-mix(in srgb, var(--danger) 40%, transparent); border-radius: 12px; display: grid; gap: 12px; justify-items: start; }
+.takedown-box p { margin: 0; }
+.dmca-form summary { cursor: pointer; font-weight: 700; display: flex; align-items: center; gap: 8px; }
+.dmca-form[open] summary { margin-bottom: 12px; }
+.dmca-form .icon { color: var(--accent-2); }
+
+/* Diagnóstico */
+.diag-panel { padding: 0; overflow: hidden; }
+.diag-row small { display: block; }
+.diag-hint { margin-top: 4px; color: var(--muted); }
+.diag-ico { width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; flex: none; }
+.diag-ok .diag-ico { background: rgba(34, 197, 94, .14); color: var(--success); }
+.diag-warn .diag-ico { background: rgba(245, 158, 11, .14); color: var(--warning); }
+.diag-error .diag-ico { background: rgba(239, 68, 68, .14); color: var(--danger); }
+
+/* Configurações */
+.color-pair { display: flex; gap: 10px; align-items: center; }
+.color-pair input[type=color] { width: 54px; height: 44px; padding: 3px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface-2); cursor: pointer; }
+.color-pair .input { max-width: 130px; }
+.theme-preview { border-radius: 14px; overflow: hidden; background: var(--bg); color: var(--text); border: 1px solid var(--border-strong); --accent-grad: linear-gradient(135deg, var(--accent), var(--accent-2)); }
+.pv-nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 16px; background: var(--surface); border-bottom: 1px solid var(--border); min-height: 54px; }
+.pv-logo { max-height: 30px; width: auto; }
+.pv-logo-text { font-family: var(--font-logo); font-size: 1.6rem; letter-spacing: .1em; background: var(--accent-grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.pv-fav { width: 24px; height: 24px; border-radius: 6px; object-fit: contain; }
+.pv-hero { padding: 28px 16px; display: grid; gap: 8px; justify-items: start; background: radial-gradient(circle at 80% 0%, color-mix(in srgb, var(--accent) 35%, transparent), transparent 60%), var(--bg-2); }
+.pv-hero span { color: var(--muted); font-size: .85rem; }
+.pv-btn { pointer-events: none; color: #fff !important; }
+.pv-row { display: flex; gap: 8px; padding: 14px 16px; flex-wrap: wrap; }
+.pv-chip { padding: 4px 12px; border-radius: 999px; background: var(--surface-2); font-size: .8rem; }
+.pv-chip.active { background: var(--accent-grad); color: #fff; }
+.settings-form .field-hint .badge { margin-right: 6px; }
+@media (max-width: 700px) { .actions-row, .form-actions { flex-direction: column; align-items: stretch; } }

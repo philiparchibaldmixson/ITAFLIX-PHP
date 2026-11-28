@@ -1,0 +1,13 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /api/
+Disallow: /install/
+Disallow: /stream.php
+Disallow: /checkout.php
+Disallow: /perfil.php
+Disallow: /perfis.php
+Disallow: /login.php
+Disallow: /cadastro.php
+
+# Troque pelo seu domínio:
+Sitemap: https://SEUDOMINIO.com.br/sitemap.php
